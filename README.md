@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Shane%20Adams&fontSize=50&fontAlign=50&fontAlignY=38&animation=fadeIn&color=0:5E81AC,50:81A1C1,100:B48EAD&desc=QA%20Automation%20Engineer%20%7C%20QA%20Analyst%20%7C%20SDET%20%7C%20Technical%20Project%20Manager&descAlignY=62&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Shane%20Adams&fontSize=50&fontAlign=50&fontAlignY=38&animation=fadeIn&color=0:5E81AC,50:81A1C1,100:B48EAD&desc=ISTQB®%20CTFL%20%7C%20QA%20Automation%20Engineer%20%7C%20QA%20Analyst%20%7C%20SDET%20%7C%20Technical%20Project%20Manager&descAlignY=62&descSize=18" />
 
 <h3>
   <img src="https://raw.githubusercontent.com/MarieLynneBlock/MarieLynneBlock/master/gifs/about-me.gif" width="65" align="middle"> About Me
