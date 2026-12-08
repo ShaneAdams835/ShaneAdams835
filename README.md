@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/MarieLynneBlock/MarieLynneBlock/master/gifs/about-me.gif" width="65" align="middle"> About Me
 </h3>
 
-<p align="left"> I am a Senior Software QA Engineer (5+ years of experience) specializing in building reliable, scalable, and high-quality software systems across FinTech, Healthcare, E-Commerce, Retail, and HR platforms. I focus on improving product quality through test automation, shift-left testing, independent testing, and CI/CD optimization, ensuring faster and safer software releases.
+<p align="left"> I am an ISTQB Certified Full Stack Software QA Engineer (5+ years of experience) specializing in building reliable, scalable, and high-quality software systems across FinTech, Healthcare, E-Commerce, Retail, and HR platforms. I focus on improving product quality through test automation, shift-left testing, independent testing, and CI/CD optimization, ensuring faster and safer software releases.
 </p>
 
 <h3 align="left">🚀 Key Highlights</h3>
