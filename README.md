@@ -102,26 +102,43 @@
     </tr>
   </thead>
   <tbody>
-    <tr>
+    <!-- <tr>
       <td>
-        <a href="https://chowmill.com"><strong>Chowmill</strong></a>
+        <a href="https://chowmill.com"><strong>ABFinance</strong></a>
       </td>
       <td>
-        SaaS-Based Corporate Catering and Employee Meal Management Platform for Offices
+        Digital Finance Platform, Delivering Smarter Financial Solutions for Modern Businesses.
       </td>
       <td>
-        Ensured 100% reliability of critical customer and vendor communication workflows by rigorously testing cron jobs, which eliminated delivery schedule errors and reduced customer service inquiries regarding meal timing by 15%.
+        Reduced critical payment and ledger defects by 40% via comprehensive
+regression and security workflow testing, delivering reliable, high-speed
       </td>
     </tr>
-    <tr>
+    <tr> -->
       <td>
-        <a href="https://www.gainwelltechnologies.com"><strong>Gainwell Technologies</strong></a>
+        <a href="https://kindersystems.com/"><strong>KinderSystems</strong></a>
       </td>
       <td>
-        Medicaid Management &amp; Healthcare Eligibility/Claims Processing Platform for State Agencies.
+        Leading Child Care Subsidy Management Software Platform, Empowering
+Agencies and Providers with Smarter, Reliable Technology.
       </td>
       <td>
-        Ensured accurate and uninterrupted Medicaid eligibility and claims-processing workflows by rigorously testing backend APIs and data-exchange modules, reducing recurring data mismatches and support tickets by 20%.
+        Achieved a 99% defect-free release for child care subsidy billing and attendance
+modules through rigorous end-to-end and data validation testing, ensuring
+uninterrupted compliance for agencies and providers.
+      </td>
+    </tr>
+        <tr>
+      <td>
+        <a href="https://www.kallidus.com"><strong>Kallidus</strong></a>
+      </td>
+      <td>
+        Cloud-Based HR Platform Specializing in Onboarding and Offboarding Processes.
+      </td>
+      <td>
+        Delivered the seamless functionality of cloud-based HR platform by rigorously
+testing End-to-end workflows and integrations. Resulted in a 95% defect-free
+release that enhanced user experience and compliance.
       </td>
     </tr>
     <tr>
@@ -134,17 +151,6 @@
       </td>
       <td>
         Cut post-release defects by 30% through rigorous regression, API, and workflow testing, ensuring faster, smoother resale operations across online, in-store, and warehouse systems.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://www.kallidus.com"><strong>Kallidus</strong></a>
-      </td>
-      <td>
-        Cloud-Based HR Platform Specializing in Onboarding and Offboarding Processes.
-      </td>
-      <td>
-        Ensured the seamless functionality of our cloud-based HR platform by rigorously testing automated workflows and integrations. Resulted in a 99% defect-free release that enhanced user experience and compliance.
       </td>
     </tr>
   </tbody>
