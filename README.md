@@ -102,9 +102,9 @@
     </tr>
   </thead>
   <tbody>
-    <!-- <tr>
+    <tr>
       <td>
-        <a href="https://chowmill.com"><strong>ABFinance</strong></a>
+        <a href="https://www.linkedin.com/company/abfinance-official/"><strong>ABFinance</strong></a>
       </td>
       <td>
         Digital Finance Platform, Delivering Smarter Financial Solutions for Modern Businesses.
@@ -114,7 +114,7 @@
 regression and security workflow testing, delivering reliable, high-speed
       </td>
     </tr>
-    <tr> -->
+    <tr>
       <td>
         <a href="https://kindersystems.com/"><strong>KinderSystems</strong></a>
       </td>
